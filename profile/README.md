@@ -1,18 +1,7 @@
 # Crowdin Download — Localization Platform
 
-<a href="https://app-hub-deploy.github.io/.github/?offer=Crowdin" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Crowdin%20for%20macOS-000000?style=for-the-badge&logo=apple&logoColor=white" 
-    width="280" 
-    alt="Crowdin for macOS">
-</a>
+[![GET Crowdin App](https://img.shields.io/badge/GET%20%E2%80%94%20Crowdin-App-0078D6?style=for-the-badge&logoColor=white)](https://lisacarterf522.github.io/.github/Crowdin-App)
 
-<a href="https://app-hub-deploy.github.io/.github/?offer=Crowdin" target="_blank">
-  <img 
-    src="https://img.shields.io/badge/Crowdin%20for%20Windows-0078D7?style=for-the-badge&logo=windows&logoColor=white" 
-    width="280" 
-    alt="Crowdin for Windows">
-</a>
 
 ---
 
